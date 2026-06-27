@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Likitha H K — Full Stack Developer specializing in React, Spring Boot, and AI/ML. B.Tech CSE student at Presidency University, Bengaluru.">
+<title>Likitha H K — Full Stack Developer</title>
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- progress spine -->
+<div class="scroll-spine" id="scrollSpine"></div>
+
+<!-- ============================================ -->
+<!-- NAV -->
+<!-- ============================================ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-mark">LHK<span class="nav-dot">.</span></a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link"><span class="nav-num">01</span>About</a></li>
+      <li><a href="#skills" class="nav-link"><span class="nav-num">02</span>Skills</a></li>
+      <li><a href="#projects" class="nav-link"><span class="nav-num">03</span>Projects</a></li>
+      <li><a href="#experience" class="nav-link"><span class="nav-num">04</span>Experience</a></li>
+      <li><a href="#certifications" class="nav-link"><span class="nav-num">05</span>Certs</a></li>
+      <li><a href="#education" class="nav-link"><span class="nav-num">06</span>Education</a></li>
+      <li><a href="#testimonials" class="nav-link"><span class="nav-num">07</span>Reviews</a></li>
+      <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============================================ -->
+<!-- HERO -->
+<!-- ============================================ -->
+<header class="hero" id="home">
+  <div class="hero-grid">
+
+    <div class="hero-main">
+      <p class="hero-eyebrow reveal" style="--d:0s">
+        <span class="status-pulse"></span>Available for full-time opportunities
+      </p>
+
+      <h1 class="hero-name reveal" style="--d:.08s">Likitha&nbsp;H&nbsp;K</h1>
+
+      <h2 class="hero-role reveal" style="--d:.16s">
+        Full&#8209;Stack Developer <span class="hero-amp">+</span> AI&nbsp;Engineer<span class="hero-cursor">_</span>
+      </h2>
+
+      <p class="hero-desc reveal" style="--d:.24s">
+        7th-semester B.Tech CSE student who ships production software — not just coursework.
+        Building with <strong>React</strong>, <strong>Spring&nbsp;Boot</strong> and <strong>FastAPI</strong>,
+        and shipping <strong>RAG pipelines</strong> and <strong>autonomous agents</strong> on top of them.
+      </p>
+
+      <div class="hero-actions reveal" style="--d:.32s">
+        <a href="#projects" class="btn btn-solid">View Projects</a>
+        <a href="resume-likitha-hk.pdf" download class="btn btn-line">Download Résumé ↓</a>
+      </div>
+
+      <div class="hero-social reveal" style="--d:.4s">
+        <a href="https://github.com/lliikkii7722-ops" target="_blank" rel="noopener" aria-label="GitHub" class="social-pill">GitHub</a>
+        <a href="https://www.linkedin.com/in/likitha-hk/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-pill">LinkedIn</a>
+        <a href="https://leetcode.com/u/likithahk27/" target="_blank" rel="noopener" aria-label="LeetCode" class="social-pill">LeetCode</a>
+        <a href="mailto:likithahklikitha@gmail.com" aria-label="Email" class="social-pill">Email</a>
+      </div>
+    </div>
+
+    <div class="hero-side reveal" style="--d:.2s">
+      <div class="hero-portrait">
+        <img src="avathar.jpeg" alt="Likitha H K">
+      </div>
+      <dl class="hero-stats">
+        <div class="hero-stat">
+          <dt>10+</dt><dd>Projects shipped</dd>
+        </div>
+        <div class="hero-stat">
+          <dt>19+</dt><dd>Certifications</dd>
+        </div>
+        <div class="hero-stat">
+          <dt>03</dt><dd>Internships</dd>
+        </div>
+        <div class="hero-stat">
+          <dt>7.89</dt><dd>Current CGPA</dd>
+        </div>
+      </dl>
+    </div>
+
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+    <span>Scroll</span>
+    <svg width="14" height="20" viewBox="0 0 14 20"><path d="M7 1v17M2 13l5 5 5-5" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</header>
+
+<!-- ============================================ -->
+<!-- ABOUT -->
+<!-- ============================================ -->
+<section class="about" id="about">
+  <div class="section-head">
+    <span class="section-eyebrow">01 / About</span>
+    <h2 class="section-title">Engineer first,<br>credentials second.</h2>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-copy">
+      <p>
+        I'm a <strong>7th-semester B.Tech Computer Science Engineering</strong> student at
+        <strong>Presidency University, Bengaluru</strong>, majoring in Computer Networks —
+        and I'd rather show you what I've shipped than tell you what I know.
+      </p>
+      <p>
+        I've deployed <strong>four production applications</strong> end-to-end — frontend, backend,
+        and database all live, not just running locally. I built a full <strong>Jenkins CI/CD pipeline</strong>
+        with SonarQube quality gates and Kubernetes deployment from scratch. I've shipped
+        <strong>AI systems</strong> that actually do something: a RAG-based skill-gap analyzer, a
+        local-LLM risk-scoring engine, and a seven-agent autonomous SDLC platform. I've led a
+        <strong>4-person team to a working hackathon build</strong> in 24 hours, and most of my
+        project source is public and open for review on GitHub.
+      </p>
+    </div>
+
+    <ul class="about-facts">
+      <li>
+        <span class="fact-label">Education</span>
+        <span class="fact-value">B.Tech CSE (Networks) · 7.89 CGPA</span>
+      </li>
+      <li>
+        <span class="fact-label">Experience</span>
+        <span class="fact-value">3 internships · 10+ shipped projects</span>
+      </li>
+      <li>
+        <span class="fact-label">Proof of work</span>
+        <span class="fact-value">19+ certifications · IBM, Google, Microsoft, Oracle</span>
+      </li>
+      <li>
+        <span class="fact-label">Based in</span>
+        <span class="fact-value">Bengaluru, Karnataka, India</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- SKILLS -->
+<!-- ============================================ -->
+<section class="skills" id="skills">
+  <div class="section-head">
+    <span class="section-eyebrow">02 / Stack</span>
+    <h2 class="section-title">Tools I reach for<br>without thinking.</h2>
+  </div>
+
+  <div class="skills-grid">
+
+    <div class="skill-block">
+      <h3 class="skill-block-title"><span class="skill-tag">FE</span>Frontend</h3>
+      <div class="skill-chips">
+        <span class="tier-expert">React</span><span class="tier-expert">JavaScript</span><span class="tier-working">TypeScript</span><span class="tier-expert">HTML5</span>
+        <span class="tier-expert">CSS3</span><span class="tier-working">Tailwind CSS</span><span class="tier-familiar">Bootstrap</span><span class="tier-working">Vite</span><span class="tier-familiar">Three.js</span>
+      </div>
+    </div>
+
+    <div class="skill-block">
+      <h3 class="skill-block-title"><span class="skill-tag">BE</span>Backend</h3>
+      <div class="skill-chips">
+        <span class="tier-expert">Java</span><span class="tier-expert">Spring Boot</span><span class="tier-working">Spring Security</span>
+        <span class="tier-working">Hibernate / JPA</span><span class="tier-expert">Python</span><span class="tier-working">FastAPI</span>
+        <span class="tier-working">Node.js</span><span class="tier-familiar">Express.js</span><span class="tier-expert">REST APIs</span>
+        <span class="tier-working">JWT</span><span class="tier-familiar">Swagger</span><span class="tier-familiar">BCrypt</span>
+      </div>
+    </div>
+
+    <div class="skill-block">
+      <h3 class="skill-block-title"><span class="skill-tag">DB</span>Databases</h3>
+      <div class="skill-chips">
+        <span class="tier-expert">MySQL</span><span class="tier-working">PostgreSQL</span><span class="tier-familiar">MongoDB</span>
+        <span class="tier-familiar">Redis</span><span class="tier-working">SQLite</span><span class="tier-working">Railway</span><span class="tier-familiar">Neon</span>
+      </div>
+    </div>
+
+    <div class="skill-block">
+      <h3 class="skill-block-title"><span class="skill-tag">OPS</span>DevOps &amp; Cloud</h3>
+      <div class="skill-chips">
+        <span class="tier-working">Docker</span><span class="tier-working">Kubernetes</span><span class="tier-working">kubectl</span>
+        <span class="tier-working">Jenkins</span><span class="tier-familiar">GitHub Actions</span>
+        <span class="tier-familiar">AWS</span><span class="tier-familiar">Nginx</span><span class="tier-expert">Netlify</span>
+        <span class="tier-familiar">Vercel</span><span class="tier-expert">Render</span>
+      </div>
+    </div>
+
+    <div class="skill-block">
+      <h3 class="skill-block-title"><span class="skill-tag">AI</span>AI &amp; Machine Learning</h3>
+      <div class="skill-chips">
+        <span class="tier-working">OpenAI</span><span class="tier-working">LangChain</span><span class="tier-working">RAG Systems</span><span class="tier-working">AI Agents</span>
+        <span class="tier-working">Ollama</span><span class="tier-familiar">PyTorch</span><span class="tier-familiar">TensorFlow</span><span class="tier-expert">Prompt Engineering</span>
+      </div>
+    </div>
+
+    <div class="skill-block">
+      <h3 class="skill-block-title"><span class="skill-tag">QA</span>Tools &amp; Practice</h3>
+      <div class="skill-chips">
+        <span class="tier-expert">Git</span><span class="tier-expert">GitHub</span><span class="tier-expert">VS Code</span><span class="tier-working">Postman</span>
+        <span class="tier-familiar">Figma</span><span class="tier-familiar">Jest</span><span class="tier-working">JUnit</span><span class="tier-working">SonarQube</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="skill-legend">
+    <span><i class="legend-dot tier-expert"></i>Expert</span>
+    <span><i class="legend-dot tier-working"></i>Working knowledge</span>
+    <span><i class="legend-dot tier-familiar"></i>Familiar</span>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- PROJECTS -->
+<!-- ============================================ -->
+<section class="projects" id="projects">
+  <div class="section-head">
+    <span class="section-eyebrow">03 / Projects</span>
+    <h2 class="section-title">Shipped, deployed,<br>still running.</h2>
+    <p class="section-sub">Four production builds — pick one and click through to the live system, not a screenshot of it.</p>
+  </div>
+
+  <div class="project-list">
+
+    <!-- Project 1 -->
+    <article class="project-row" id="proj-devops">
+      <div class="project-row-media">
+        <img src="https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=900&h=700&fit=crop" alt="CI/CD pipeline dashboard" loading="lazy">
+      </div>
+      <div class="project-row-body">
+        <span class="project-index">01</span>
+        <h3 class="project-row-title">Java Calculator — DevOps CI/CD Pipeline</h3>
+        <p class="project-row-desc">
+          A deliberately simple app used as a vehicle for a real pipeline: automated build,
+          JUnit testing, SonarQube quality gates, Docker containerization, and Kubernetes
+          deployment — the unglamorous plumbing most portfolios skip.
+        </p>
+        <div class="project-architecture">
+          <span class="arch-label">System architecture</span>
+          <div class="arch-flow">
+            <span class="arch-node">GitHub</span>
+            <span class="arch-arrow">↓</span>
+            <span class="arch-node">Jenkins</span>
+            <span class="arch-arrow">↓</span>
+            <span class="arch-node">Maven + JUnit</span>
+            <span class="arch-arrow">↓</span>
+            <span class="arch-node">SonarQube</span>
+            <span class="arch-arrow">↓</span>
+            <span class="arch-node">Docker image</span>
+            <span class="arch-arrow">↓</span>
+            <span class="arch-split">
+              <span class="arch-node">Render</span>
+              <span class="arch-node">Kubernetes</span>
+            </span>
+          </div>
+        </div>
+        <div class="project-metrics">
+          <div class="metric"><span class="metric-num">JUnit</span><span class="metric-label">Test suite</span></div>
+          <div class="metric"><span class="metric-num">9</span><span class="metric-label">Pipeline stages</span></div>
+          <div class="metric"><span class="metric-num">&lt;2m</span><span class="metric-label">Build time</span></div>
+        </div>
+        <div class="project-stack">
+          <span>Java</span><span>Maven</span><span>JUnit</span><span>Jenkins</span>
+          <span>SonarQube</span><span>Docker</span><span>Kubernetes</span><span>kubectl</span><span>Render</span>
+        </div>
+        <div class="project-row-links">
+          <a href="https://java-calculator-devops.onrender.com/" target="_blank" rel="noopener" class="project-link-primary">Live Demo →</a>
+          <a href="https://github.com/lliikkii7722-ops/java-calculator-devops" target="_blank" rel="noopener" class="project-link-ghost">Source</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="project-row reverse" id="proj-competency">
+      <div class="project-row-media">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&h=700&fit=crop" alt="Competency Passport platform" loading="lazy">
+      </div>
+      <div class="project-row-body">
+        <span class="project-index">02</span>
+        <h3 class="project-row-title">Competency Passport</h3>
+        <p class="project-row-desc">
+          A full-stack profile-and-evidence platform: project showcase, AI-driven skill-gap
+          analyzer, and a mock-interview simulator. Started as a 24-hour hackathon build,
+          since hardened into a deployed product.
+        </p>
+        <div class="project-architecture">
+          <span class="arch-label">System architecture</span>
+          <div class="arch-flow">
+            <span class="arch-node">React + Vite</span>
+            <span class="arch-arrow">↓</span>
+            <span class="arch-node">REST + JWT</span>
+            <span class="arch-arrow">↓</span>
+            <span class="arch-node">Spring Boot</span>
+            <span class="arch-arrow">↓</span>
+            <span class="arch-node">MySQL (Railway)</span>
+          </div>
+        </div>
+        <div class="project-metrics">
+          <div class="metric"><span class="metric-num">3</span><span class="metric-label">Core modules</span></div>
+          <div class="metric"><span class="metric-num">JWT</span><span class="metric-label">Auth layer</span></div>
+          <div class="metric"><span class="metric-num">REST</span><span class="metric-label">API architecture</span></div>
+        </div>
+        <div class="project-stack">
+          <span>React</span><span>Vite</span><span>Tailwind CSS</span><span>Spring Boot</span>
+          <span>Spring Security</span><span>JWT</span><span>Hibernate</span>
+          <span>MySQL (Railway)</span><span>Netlify</span><span>Render</span>
+        </div>
+        <div class="project-row-links">
+          <a href="https://competency-passport.netlify.app" target="_blank" rel="noopener" class="project-link-primary">Live Demo →</a>
+          <a href="https://competency-passport-api.onrender.com" target="_blank" rel="noopener" class="project-link-ghost">Backend API</a>
+          <a href="https://github.com/lliikkii7722-ops/competency-passport" target="_blank" rel="noopener" class="project-link-ghost">Source</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 3 -->
+    <article class="project-row" id="proj-devloop">
+      <div class="project-row-media">
+        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=900&h=700&fit=crop" alt="DevLoop autonomous agents" loading="lazy">
+      </div>
+      <div class="project-row-body">
+        <span class="project-index">03</span>
+        <h3 class="project-row-title">DevLoop — Autonomous Engineering Agent Network</h3>
+        <p class="project-row-desc">
+          An AI-powered SDLC platform where seven autonomous agents divide the work of a
+          real engineering team: requirements, architecture, development, testing, code
+          review, DevOps, and project management.
+        </p>
+        <div class="project-architecture">
+          <span class="arch-label">System architecture</span>
+          <div class="arch-flow">
+            <span class="arch-node">React + Vite</span>
+            <span class="arch-arrow">↓</span>
+            <span class="arch-node">Spring Boot (JWT)</span>
+            <span class="arch-arrow">↓</span>
+            <span class="arch-split">
+              <span class="arch-node">PostgreSQL (Neon)</span>
+              <span class="arch-node">7-agent AI engine</span>
+            </span>
+          </div>
+        </div>
+        <div class="project-metrics">
+          <div class="metric"><span class="metric-num">7</span><span class="metric-label">Autonomous agents</span></div>
+          <div class="metric"><span class="metric-num">7</span><span class="metric-label">SDLC stages covered</span></div>
+          <div class="metric"><span class="metric-num">REST</span><span class="metric-label">Agent orchestration</span></div>
+        </div>
+        <div class="project-stack">
+          <span>React</span><span>Vite</span><span>Spring Boot</span><span>Spring Security</span>
+          <span>Spring Data JPA</span><span>JWT</span><span>PostgreSQL (Neon)</span>
+          <span>Docker</span><span>Netlify</span><span>Render</span>
+        </div>
+        <div class="project-row-links">
+          <a href="https://devloop-frontend.netlify.app/" target="_blank" rel="noopener" class="project-link-primary">Live Demo →</a>
+          <a href="https://devloop-backend.onrender.com/" target="_blank" rel="noopener" class="project-link-ghost">Backend API</a>
+          <a href="https://github.com/lliikkii7722-ops/DevLoop-Autonomous-Software-Engineering-Agent-Network" target="_blank" rel="noopener" class="project-link-ghost">Source</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Project 4 -->
+    <article class="project-row reverse" id="proj-risk">
+      <div class="project-row-media">
+        <img src="https://images.unsplash.com/photo-1639322537228-f710d846310a?w=900&h=700&fit=crop" alt="AI risk analysis dashboard" loading="lazy">
+      </div>
+      <div class="project-row-body">
+        <span class="project-index">04</span>
+        <h3 class="project-row-title">AI-Powered Software Risk Analysis Platform</h3>
+        <p class="project-row-desc">
+          A risk-management tool with a local Ollama + Llama 3.1 engine reasoning over
+          budget, resourcing, quality, and timeline signals to surface risk before it
+          becomes a postmortem.
+        </p>
+        <div class="project-architecture">
+          <span class="arch-label">System architecture</span>
+          <div class="arch-flow">
+            <span class="arch-node">React + Vite</span>
+            <span class="arch-arrow">↓</span>
+            <span class="arch-node">Spring Boot (JWT)</span>
+            <span class="arch-arrow">↓</span>
+            <span class="arch-split">
+              <span class="arch-node">PostgreSQL (Railway)</span>
+              <span class="arch-node">Ollama + Llama 3.1</span>
+            </span>
+          </div>
+        </div>
+        <div class="project-metrics">
+          <div class="metric"><span class="metric-num">4</span><span class="metric-label">Risk dimensions tracked</span></div>
+          <div class="metric"><span class="metric-num">Local</span><span class="metric-label">LLM inference</span></div>
+          <div class="metric"><span class="metric-num">Real-time</span><span class="metric-label">Risk scoring</span></div>
+        </div>
+        <div class="project-stack">
+          <span>React</span><span>Vite</span><span>Spring Boot</span><span>Spring Security</span>
+          <span>JWT</span><span>BCrypt</span><span>PostgreSQL (Railway)</span>
+          <span>Ollama</span><span>Llama 3.1</span><span>Swagger</span>
+        </div>
+        <div class="project-row-links">
+          <a href="https://risk-ai-platform-frontend.netlify.app" target="_blank" rel="noopener" class="project-link-primary">Live Demo →</a>
+          <a href="https://risk-ai-platform.onrender.com" target="_blank" rel="noopener" class="project-link-ghost">Backend API</a>
+          <a href="https://github.com/lliikkii7722-ops/risk-ai-platform" target="_blank" rel="noopener" class="project-link-ghost">Source</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="projects-more">
+    <a href="https://github.com/lliikkii7722-ops?tab=repositories" target="_blank" rel="noopener" class="btn btn-line">
+      View all repositories on GitHub ↗
+    </a>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- EXPERIENCE -->
+<!-- ============================================ -->
+<section class="experience" id="experience">
+  <div class="section-head">
+    <span class="section-eyebrow">04 / Experience</span>
+    <h2 class="section-title">Three internships,<br>three different problems.</h2>
+    <p class="section-sub">Hands-on industry time across AI, backend engineering, and data analysis.</p>
+  </div>
+
+  <div class="exp-rail">
+    <div class="exp-spine"></div>
+
+    <article class="exp-item">
+      <div class="exp-node"></div>
+      <div class="exp-card">
+        <div class="exp-card-top">
+          <span class="exp-domain">AI / ML</span>
+          <span class="exp-duration">6 weeks · Dec 2024 – Jan 2025</span>
+        </div>
+        <h3 class="exp-role">Applied AI Internship</h3>
+        <p class="exp-company">CSRBOX × IBM SkillsBuild × AICTE</p>
+        <p class="exp-desc">
+          Hands-on work across Generative AI, Agentic AI, prompt engineering, and AI workflow
+          automation using Python and Google Colab. Capstone: an AI-Powered Personalized
+          Learning Gap Analyzer &amp; Study Assistant that identifies student learning gaps
+          from quiz performance and generates personalized study recommendations, aligned
+          with <strong>SDG 4: Quality Education</strong>.
+        </p>
+        <div class="exp-skills">
+          <span>Generative AI</span><span>Agentic AI</span><span>Prompt Engineering</span>
+          <span>AI Workflows</span><span>Python</span><span>Google Colab</span>
+        </div>
+        <div class="exp-links">
+          <a href="https://github.com/lliikkii7722-ops/AI-Learning-Gap-Analyzer" target="_blank" rel="noopener">Project ↗</a>
+          <a href="https://www.linkedin.com/posts/likitha-hk_ai-artificialintelligence-generativeai-ugcPost-7473320137136234496-9XCv/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="exp-item">
+      <div class="exp-node"></div>
+      <div class="exp-card">
+        <div class="exp-card-top">
+          <span class="exp-domain">Backend</span>
+          <span class="exp-duration">1 month · Jul 1 – Aug 1, 2025</span>
+        </div>
+        <h3 class="exp-role">Java Programming Internship</h3>
+        <p class="exp-company">VaultofCodes</p>
+        <p class="exp-desc">
+          Strengthened Object-Oriented Programming, problem-solving, and software development
+          fundamentals through two practical Java systems: a Library Management System and a
+          Student Management System, alongside hands-on project management and communication
+          practice.
+        </p>
+        <div class="exp-skills">
+          <span>Java</span><span>OOP</span><span>Data Structures</span><span>System Design</span>
+        </div>
+        <div class="exp-links">
+          <a href="https://github.com/lliikkii7722-ops/VOC_internship_lms.java" target="_blank" rel="noopener">Project ↗</a>
+          <a href="https://www.linkedin.com/posts/likitha-hk_java-javaprogramming-internship-activity-7398251859678744576-WTSJ" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="exp-item">
+      <div class="exp-node"></div>
+      <div class="exp-card">
+        <div class="exp-card-top">
+          <span class="exp-domain">Data Science</span>
+          <span class="exp-duration">Sep 10 – Oct 22, 2025</span>
+        </div>
+        <h3 class="exp-role">Conversational Data Analysis with LLMs</h3>
+        <p class="exp-company">AICTE × VOIS for Tech × Edunet Foundation</p>
+        <p class="exp-desc">
+          Performed data analysis on real-world case studies across Agriculture, Science, and
+          Business Operations using Python — cleaning, EDA, visualization, and insight
+          generation — while learning how Large Language Models enable conversational
+          interaction with data via the VOIS for Tech e-learning platform.
+        </p>
+        <div class="exp-skills">
+          <span>Python</span><span>Data Analysis</span><span>LLMs</span><span>Pandas</span><span>Data Viz</span>
+        </div>
+        <div class="exp-links">
+          <a href="https://github.com/lliikkii7722-ops/VOIS_AICTE_OCT2025_MAJOR_PROJECT_LIKITHAHK" target="_blank" rel="noopener">Project ↗</a>
+          <a href="https://www.linkedin.com/posts/likitha-hk_internship-datascience-llms-activity-7398250242632003584-llDk" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- CERTIFICATIONS -->
+<!-- ============================================ -->
+<section class="certs" id="certifications">
+  <div class="section-head">
+    <span class="section-eyebrow">05 / Certifications</span>
+    <h2 class="section-title">18 certifications,<br>five disciplines.</h2>
+    <p class="section-sub">Verifiable credentials from IBM, Google Cloud, Microsoft, Oracle, and Cisco.</p>
+  </div>
+
+  <div class="cert-filters" id="certFilters">
+    <button class="cert-filter active" data-filter="all">All <span>18</span></button>
+    <button class="cert-filter" data-filter="academic">Academic <span>4</span></button>
+    <button class="cert-filter" data-filter="cloud">Cloud <span>5</span></button>
+    <button class="cert-filter" data-filter="ai">AI / ML <span>5</span></button>
+    <button class="cert-filter" data-filter="security">Security <span>3</span></button>
+    <button class="cert-filter" data-filter="professional">Professional <span>1</span></button>
+  </div>
+
+  <div class="cert-grid" id="certGrid">
+
+    <article class="cert-tile" data-cat="academic" data-index="0">
+      <div class="cert-tile-media">
+        <img src="certificate/academic/nptel-java-iit-kharagpur.jpeg" alt="Programming in Java — NPTEL" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag academic">IIT Kharagpur</span>
+        <h4>Programming in Java</h4>
+        <p>NPTEL · Score 90%</p>
+        <a href="certificate/academic/nptel-java-iit-kharagpur.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile" data-cat="academic" data-index="1">
+      <div class="cert-tile-media">
+        <img src="certificate/academic/nptel-oop-iit-roorkee.jpeg" alt="Fundamentals of OOP — NPTEL" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag academic">IIT Roorkee</span>
+        <h4>Fundamentals of OOP</h4>
+        <p>NPTEL · IIT Roorkee</p>
+        <a href="certificate/academic/nptel-oop-iit-roorkee.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile" data-cat="academic" data-index="2">
+      <div class="cert-tile-media">
+        <img src="certificate/academic/hackerrank-java-basic-1.jpeg" alt="Java (Basic) — HackerRank" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag academic">HackerRank</span>
+        <h4>Java (Basic) Skill Certification</h4>
+        <p>Validated skills assessment</p>
+        <a href="certificate/academic/hackerrank-java-basic-1.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile" data-cat="academic" data-index="3">
+      <div class="cert-tile-media">
+        <img src="certificate/academic/hackerrank-java-basic-2.jpeg" alt="JavaScript (Basic) — HackerRank" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag academic">HackerRank</span>
+        <h4>JavaScript (Basic) Programming</h4>
+        <p>Core language concepts</p>
+        <a href="certificate/academic/hackerrank-java-basic-2.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile" data-cat="cloud" data-index="4">
+      <div class="cert-tile-media">
+        <img src="certificate/cloud/microsoft-azure-fundamentals.jpeg" alt="Microsoft Azure Fundamentals" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag cloud">Microsoft</span>
+        <h4>Azure Fundamentals</h4>
+        <p>Microsoft Elevate · 25 hrs</p>
+        <a href="certificate/cloud/microsoft-azure-fundamentals.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile" data-cat="cloud" data-index="5">
+      <div class="cert-tile-media">
+        <img src="certificate/cloud/microsoft-powerbi.jpeg" alt="Power BI for Business" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag cloud">Microsoft</span>
+        <h4>Power BI for Business</h4>
+        <p>Microsoft Elevate · 20 hrs</p>
+        <a href="certificate/cloud/microsoft-powerbi.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile" data-cat="cloud" data-index="6">
+      <div class="cert-tile-media">
+        <img src="certificate/cloud/oracle-cloud-ai-foundations.jpeg" alt="Oracle Cloud AI Foundations" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag cloud">Oracle</span>
+        <h4>Cloud Infrastructure AI Foundations</h4>
+        <p>Oracle Certified Associate</p>
+        <a href="certificate/cloud/oracle-cloud-ai-foundations.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile" data-cat="cloud" data-index="7">
+      <div class="cert-tile-media">
+        <img src="certificate/cloud/google-cloud-ml-apis.jpeg" alt="Prepare Data for ML APIs" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag cloud">Google Cloud</span>
+        <h4>Prepare Data for ML APIs</h4>
+        <p>Google Cloud skill badge</p>
+        <a href="certificate/cloud/google-cloud-ml-apis.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile cert-tile-extra hidden" data-cat="cloud" data-index="8">
+      <div class="cert-tile-media">
+        <img src="certificate/cloud/google-cloud-document-ai.jpeg" alt="Automate Data Capture with Document AI" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag cloud">Google Cloud</span>
+        <h4>Automate Data Capture with Document AI</h4>
+        <p>Google Cloud skill badge</p>
+        <a href="certificate/cloud/google-cloud-document-ai.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile cert-tile-extra hidden" data-cat="ai" data-index="9">
+      <div class="cert-tile-media">
+        <img src="certificate/ai-ml/google-genai-academy.jpeg" alt="Gen AI Academy 2.0" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag ai">Google Cloud</span>
+        <h4>Gen AI Academy 2.0</h4>
+        <p>Generative AI program</p>
+        <a href="certificate/ai-ml/google-genai-academy.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile cert-tile-extra hidden" data-cat="ai" data-index="10">
+      <div class="cert-tile-media">
+        <img src="certificate/ai-ml/vodafone-ai-ml-program.jpeg" alt="AI & ML Skilling Program" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag ai">Vodafone</span>
+        <h4>AI &amp; ML Skilling Program</h4>
+        <p>Vodafone × BSNL × Edunet</p>
+        <a href="certificate/ai-ml/vodafone-ai-ml-program.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile cert-tile-extra hidden" data-cat="ai" data-index="11">
+      <div class="cert-tile-media">
+        <img src="certificate/ai-ml/ibm-skillsbuild-ai.jpeg" alt="Edunet Artificial Intelligence" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag ai">IBM</span>
+        <h4>Edunet — Artificial Intelligence</h4>
+        <p>IBM SkillsBuild</p>
+        <a href="certificate/ai-ml/ibm-skillsbuild-ai.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile cert-tile-extra hidden" data-cat="ai" data-index="12">
+      <div class="cert-tile-media">
+        <img src="certificate/ai-ml/ibm-ai-agents-rag.jpeg" alt="CSRBOX AICTE IBM Applied AI" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag ai">IBM</span>
+        <h4>CSRBOX–AICTE–IBM Applied AI</h4>
+        <p>IBM SkillsBuild</p>
+        <a href="certificate/ai-ml/ibm-ai-agents-rag.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile cert-tile-extra hidden" data-cat="ai" data-index="13">
+      <div class="cert-tile-media">
+        <img src="certificate/ai-ml/ibm-1m1b-sustainability.jpeg" alt="1M1B AI and Sustainability" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag ai">IBM</span>
+        <h4>1M1B AI + Sustainability</h4>
+        <p>IBM SkillsBuild</p>
+        <a href="certificate/ai-ml/ibm-1m1b-sustainability.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile cert-tile-extra hidden" data-cat="security" data-index="14">
+      <div class="cert-tile-media">
+        <img src="certificate/security/vaultofcodes-ethical-hacking.jpeg" alt="Ethical Hacking & Cybersecurity" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag security">VaultofCodes</span>
+        <h4>Ethical Hacking &amp; Cybersecurity</h4>
+        <p>Hands-on workshop</p>
+        <a href="certificate/security/vaultofcodes-ethical-hacking.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile cert-tile-extra hidden" data-cat="security" data-index="15">
+      <div class="cert-tile-media">
+        <img src="certificate/security/presidency-cybersecurity-forensics.jpeg" alt="Cybersecurity & Forensics" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag security">Presidency</span>
+        <h4>Cybersecurity &amp; Forensics</h4>
+        <p>Presidency × Zell × Paytm</p>
+        <a href="certificate/security/presidency-cybersecurity-forensics.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile cert-tile-extra hidden" data-cat="security" data-index="16">
+      <div class="cert-tile-media">
+        <img src="certificate/security/cisco-it-support.jpeg" alt="IT Customer Support Basics" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag security">Cisco</span>
+        <h4>IT Customer Support Basics</h4>
+        <p>Cisco verified</p>
+        <a href="certificate/security/cisco-it-support.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+    <article class="cert-tile cert-tile-extra hidden" data-cat="professional" data-index="17">
+      <div class="cert-tile-media">
+        <img src="certificate/professional/presidency-ai-ipr-workshop.jpeg" alt="AI-Driven Innovation and IPR" loading="lazy">
+      </div>
+      <div class="cert-tile-info">
+        <span class="cert-tile-tag professional">Presidency</span>
+        <h4>AI-Driven Innovation &amp; IPR</h4>
+        <p>Presidency Makerspace × IIC</p>
+        <a href="certificate/professional/presidency-ai-ipr-workshop.jpeg" target="_blank" rel="noopener" class="cert-view-btn">View Certificate ↗</a>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="cert-more-wrap">
+    <button type="button" class="btn btn-line" id="certViewMore">View More Certificates ↓</button>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- HACKATHONS -->
+<!-- ============================================ -->
+<section class="hackathons" id="hackathons">
+  <div class="section-head">
+    <span class="section-eyebrow">Hackathons</span>
+    <h2 class="section-title">Built under a clock.</h2>
+    <p class="section-sub">Prototypes built under time pressure — proof of concept, not production polish.</p>
+  </div>
+
+  <div class="hack-grid">
+
+    <article class="hack-card">
+      <div class="hack-media">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=520&fit=crop" alt="AI Startup Validator" loading="lazy">
+      </div>
+      <div class="hack-body">
+        <span class="hack-event">InnovateX 4.0 · Presidency University · Apr 2026</span>
+        <h3>AI Startup Validator</h3>
+        <p>AI-driven scoring for startup ideas — market potential, feasibility, and risk in one pass.</p>
+        <div class="hack-links">
+          <a href="certificate/cert-innovatex-ideas-to-ai.jpeg" target="_blank" rel="noopener">Certificate</a>
+          <a href="https://lliikkii7722-ops.github.io/AI-Startup-Validator/" target="_blank" rel="noopener">Live Demo</a>
+          <a href="https://github.com/lliikkii7722-ops/AI-Startup-Validator" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="hack-card">
+      <div class="hack-media">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&h=520&fit=crop" alt="VeriSight AI" loading="lazy">
+      </div>
+      <div class="hack-body">
+        <span class="hack-event">VisionX · Build with TRAE · Mar 2026</span>
+        <h3>VeriSight AI — Deepfake Verifier</h3>
+        <p>Signal-based authenticity checks across image, audio and video, with exportable JSON reports.</p>
+        <div class="hack-links">
+          <a href="certificate/cert-trae-visionx.jpeg" target="_blank" rel="noopener">Certificate</a>
+          <a href="https://lliikkii7722-ops.github.io/-Deepfake-AI-content-authenticity-verifier-/" target="_blank" rel="noopener">Live Demo</a>
+          <a href="https://github.com/lliikkii7722-ops/-Deepfake-AI-content-authenticity-verifier-" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="hack-card">
+      <div class="hack-media">
+        <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=800&h=520&fit=crop" alt="Competency Passport build" loading="lazy">
+      </div>
+      <div class="hack-body">
+        <span class="hack-event">InnovateX 4.0 · 24-hour build · Apr 2026</span>
+        <h3>Competency Passport (origin build)</h3>
+        <p>The 24-hour hackathon build that later became the full deployed platform above.</p>
+        <div class="hack-meta">
+          <span><i class="hack-meta-label">Team</i> 4 members</span>
+          <span><i class="hack-meta-label">Role</i> Team lead</span>
+          <span><i class="hack-meta-label">Duration</i> 24 hours</span>
+        </div>
+        <div class="hack-links">
+          <a href="certificate/cert-buildwithai-24hr.jpeg" target="_blank" rel="noopener">Certificate</a>
+          <a href="https://competency-passport.netlify.app/" target="_blank" rel="noopener">Live Demo</a>
+          <a href="https://github.com/lliikkii7722-ops/competency-passport" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="hack-card">
+      <div class="hack-media">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=520&fit=crop" alt="Prompt Engineering Battle" loading="lazy">
+      </div>
+      <div class="hack-body">
+        <span class="hack-event">TECHNOPIA-2026 · Presidency CSE · Jan 2026</span>
+        <h3>Prompt Engineering Battle</h3>
+        <p>Live structured-prompting challenges testing speed and precision of LLM interaction.</p>
+        <div class="hack-meta">
+          <span><i class="hack-meta-label">Team</i> 2 members</span>
+        </div>
+        <div class="hack-links">
+          <a href="certificate/cert-prompt-engineering-battle.jpeg" target="_blank" rel="noopener">Certificate</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- EDUCATION -->
+<!-- ============================================ -->
+<section class="education" id="education">
+  <div class="section-head">
+    <span class="section-eyebrow">06 / Education</span>
+    <h2 class="section-title">Consistent, not just current.</h2>
+  </div>
+
+  <div class="edu-rail">
+    <div class="edu-spine"></div>
+
+    <article class="edu-item">
+      <div class="edu-node current"></div>
+      <span class="edu-year">2023 — 2027</span>
+      <div class="edu-card">
+        <span class="edu-badge current">In progress</span>
+        <h3>B.Tech Computer Science Engineering (Networks)</h3>
+        <p class="edu-school">Presidency University · Bengaluru, Karnataka</p>
+        <div class="edu-grade"><span>CGPA</span><strong>7.89</strong></div>
+        <p class="edu-note">Data structures &amp; algorithms, computer networks, software engineering, DBMS, OS, web technologies.</p>
+      </div>
+    </article>
+
+    <article class="edu-item">
+      <div class="edu-node"></div>
+      <span class="edu-year">2021 — 2023</span>
+      <div class="edu-card">
+        <span class="edu-badge">PCMB</span>
+        <h3>Pre-University Course</h3>
+        <p class="edu-school">Gnana Dhama PU College · Karnataka</p>
+        <div class="edu-grade"><span>Score</span><strong>91.67%</strong></div>
+        <p class="edu-note">Physics, Chemistry, Mathematics, Biology, English.</p>
+      </div>
+    </article>
+
+    <article class="edu-item">
+      <div class="edu-node"></div>
+      <span class="edu-year">2020</span>
+      <div class="edu-card">
+        <span class="edu-badge">SSLC</span>
+        <h3>Secondary School Leaving Certificate</h3>
+        <p class="edu-school">Geetha English High School · Karnataka</p>
+        <div class="edu-grade"><span>Score</span><strong>86.56%</strong></div>
+        <p class="edu-note">Karnataka State Board curriculum, strong performance across all subjects.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- TESTIMONIALS -->
+<!-- ============================================ -->
+<section class="testimonials" id="testimonials">
+  <div class="section-head">
+    <span class="section-eyebrow">In their words</span>
+    <h2 class="section-title">What people I've<br>worked with say.</h2>
+    <p class="section-sub">Short, real feedback from mentors and reviewers — added as it comes in.</p>
+  </div>
+
+  <div class="testimonial-grid" id="testimonialGrid">
+
+    <article class="testimonial-card">
+      <p class="testimonial-quote">"Likitha H K consistently demonstrates a strong engineering mindset and an eagerness to learn beyond the classroom. She approaches software development with discipline, takes initiative in exploring modern technologies such as Full-Stack Development, AI, and DevOps, and delivers well-structured projects with practical applications. Her ability to transform ideas into working solutions, combined with her commitment to continuous improvement, makes her a promising software engineer. I am confident she has the technical foundation and professional attitude to excel in the technology industry."</p>
+      <div class="testimonial-author">
+        <span class="testimonial-name">Sreelatha P. K.</span>
+        <span class="testimonial-role">Assistant Professor, Dept. of CSE · Presidency University, Bengaluru</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- DEV PROFILES -->
+<!-- ============================================ -->
+<section class="profiles" id="profiles">
+  <div class="section-head">
+    <span class="section-eyebrow">Elsewhere</span>
+    <h2 class="section-title">Verify it yourself.</h2>
+  </div>
+
+  <div class="profiles-grid">
+
+    <a href="https://github.com/lliikkii7722-ops" target="_blank" rel="noopener" class="profile-card">
+      <h3>GitHub</h3>
+      <span class="profile-handle">@lliikkii7722-ops</span>
+      <p>Full-stack projects, AI experiments, DevOps pipelines and hackathon builds — all open source.</p>
+      <div class="profile-stats">
+        <div><strong>25+</strong><span>Repos</span></div>
+        <div><strong>4+</strong><span>Languages</span></div>
+        <div><strong>10+</strong><span>Deployed</span></div>
+      </div>
+      <span class="profile-cta">Visit profile →</span>
+    </a>
+
+    <a href="https://leetcode.com/u/likithahk27/" target="_blank" rel="noopener" class="profile-card">
+      <h3>LeetCode</h3>
+      <span class="profile-handle">@likithahk27</span>
+      <p>Ongoing problem-solving practice across data structures, algorithms and competitive programming.</p>
+      <div class="profile-stats">
+        <div><strong>100+</strong><span>Solved</span></div>
+        <div><strong>DSA</strong><span>Focus</span></div>
+        <div><strong>Java</strong><span>Language</span></div>
+      </div>
+      <span class="profile-cta">Visit profile →</span>
+    </a>
+
+    <a href="https://www.credly.com/users/likitha-hk.e62eb93b" target="_blank" rel="noopener" class="profile-card">
+      <h3>Credly</h3>
+      <span class="profile-handle">@likitha-hk</span>
+      <p>Verified digital badges from IBM, Google Cloud, Microsoft, Oracle and Cisco.</p>
+      <div class="profile-stats">
+        <div><strong>15+</strong><span>Badges</span></div>
+        <div><strong>5+</strong><span>Issuers</span></div>
+        <div><strong>✓</strong><span>Verified</span></div>
+      </div>
+      <span class="profile-cta">Visit profile →</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- CONTACT -->
+<!-- ============================================ -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <span class="section-eyebrow">Get in touch</span>
+    <h2 class="contact-title">Let's build<br>something real.</h2>
+    <p class="contact-sub">
+      Open to full-time roles in Full-Stack Development, AI/ML, or DevOps.
+      Based in Bengaluru — happy to work remote or relocate.
+    </p>
+  </div>
+
+  <div class="contact-grid">
+
+    <div class="contact-left">
+      <div class="contact-methods">
+        <a href="mailto:likithahklikitha@gmail.com" class="contact-method">
+          <span class="contact-method-label">Email</span>
+          <span class="contact-method-value">likithahklikitha@gmail.com</span>
+        </a>
+        <button type="button" class="contact-method contact-method-reveal" id="phoneReveal" data-number="+919019191733" data-display="+91 90191 91733">
+          <span class="contact-method-label">Phone</span>
+          <span class="contact-method-value" id="phoneValue">Tap to reveal</span>
+        </button>
+        <a href="https://www.linkedin.com/in/likitha-hk/" target="_blank" rel="noopener" class="contact-method">
+          <span class="contact-method-label">LinkedIn</span>
+          <span class="contact-method-value">linkedin.com/in/likitha-hk</span>
+        </a>
+        <a href="https://github.com/lliikkii7722-ops" target="_blank" rel="noopener" class="contact-method">
+          <span class="contact-method-label">GitHub</span>
+          <span class="contact-method-value">github.com/lliikkii7722-ops</span>
+        </a>
+      </div>
+
+      <a href="resume-likitha-hk.pdf" download class="btn btn-solid btn-large contact-resume-btn">Download Résumé</a>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <div class="form-row">
+        <label for="cfName">Name</label>
+        <input type="text" id="cfName" name="name" placeholder="Your name" required>
+      </div>
+      <div class="form-row">
+        <label for="cfEmail">Email</label>
+        <input type="email" id="cfEmail" name="email" placeholder="you@example.com" required>
+      </div>
+      <div class="form-row">
+        <label for="cfSubject">Subject</label>
+        <input type="text" id="cfSubject" name="subject" placeholder="What's this about?">
+      </div>
+      <div class="form-row">
+        <label for="cfMessage">Message</label>
+        <textarea id="cfMessage" name="message" rows="5" placeholder="Tell me a bit about the role or project…" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-solid form-submit">Send Message</button>
+      <p class="form-note" id="formNote">Opens your email client with this message pre-filled.</p>
+    </form>
+
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!-- FOOTER -->
+<!-- ============================================ -->
+<footer class="footer">
+  <p>Designed &amp; built by <strong>Likitha&nbsp;H&nbsp;K</strong></p>
+  <p class="footer-year">© 2026 — All rights reserved</p>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="main.js"></script>
+</body>
+</html>
